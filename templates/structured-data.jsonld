@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Business Name",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "description": "One-sentence description of the business, its services and who it serves.",
+      "email": "hello@example.com",
+      "telephone": "+44 20 7946 0000",
+      "sameAs": [
+        "https://www.linkedin.com/company/example",
+        "https://github.com/example"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Business Name",
+      "publisher": { "@id": "https://example.com/#organization" },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/page/#webpage",
+      "url": "https://example.com/page/",
+      "name": "Page title with main keyword | Business Name",
+      "description": "Clear one-sentence description of this page.",
+      "isPartOf": { "@id": "https://example.com/#website" },
+      "about": { "@id": "https://example.com/#organization" },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Page", "item": "https://example.com/page/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the business do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answer in one or two plain sentences, matching the visible page text."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can customers get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explain the first step, price or timeframe if known, and how to contact the business."
+          }
+        }
+      ]
+    }
+  ]
+}
