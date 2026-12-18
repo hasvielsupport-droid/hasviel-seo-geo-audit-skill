@@ -1,0 +1,26 @@
+# Your Business Name
+
+> One-sentence summary of what the business does, who it serves and where. Replace every example.com link with a real, canonical URL and place the finished file at https://example.com/llms.txt
+
+## About
+
+- [Home](https://example.com/): What the business offers and its main promise.
+- [About](https://example.com/about/): Background, team, credentials and location.
+- [Contact](https://example.com/contact/): Email, phone, address and opening hours.
+
+## Services
+
+- [Service one](https://example.com/services/service-one/): Who it is for, what is included and the outcome.
+- [Service two](https://example.com/services/service-two/): Who it is for, what is included and the outcome.
+- [Pricing](https://example.com/pricing/): Plans, prices and what each plan includes.
+
+## Resources
+
+- [Blog](https://example.com/blog/): Guides and articles.
+- [FAQ](https://example.com/faq/): Answers to common customer questions.
+- [Case studies](https://example.com/case-studies/): Results and client examples.
+
+## Optional
+
+- [Privacy policy](https://example.com/privacy/): How personal data is handled.
+- [Terms](https://example.com/terms/): Terms of service.
