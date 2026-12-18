@@ -1,0 +1,32 @@
+# robots.txt template — replace example.com with your real domain.
+# Place the finished file at https://example.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Keep private and duplicate areas out of the index.
+Disallow: /admin/
+Disallow: /login
+Disallow: /checkout
+Disallow: /search?
+Disallow: /*?sort=
+Disallow: /*?filter=
+
+# AI search and answer-engine crawlers (GEO/AEO).
+# Remove a block below if you do not want that crawler to read the site.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
